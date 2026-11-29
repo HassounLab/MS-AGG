@@ -1,0 +1,9 @@
+{
+  "algorithm": "pointwise",
+  "seed": 42,
+  "parameters": {
+    "C": 1,
+    "max_iter": 2000,
+    "tol": 0.0001
+  }
+}

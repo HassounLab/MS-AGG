@@ -1,0 +1,14 @@
+{
+  "description": "Portable reference configuration; requires an explicitly supplied validation set",
+  "algorithm": "yetirank",
+  "seed": 0,
+  "group_cap": 5000,
+  "early_stopping_rounds": 30,
+  "parameters": {
+    "iterations": 200,
+    "depth": 6,
+    "learning_rate": 0.05,
+    "thread_count": 8,
+    "eval_metric": "NDCG:top=10;type=Exp"
+  }
+}

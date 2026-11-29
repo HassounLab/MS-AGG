@@ -1,0 +1,10 @@
+include LICENSE README.md requirements-reproduction.txt
+include .gitignore .gitattributes
+recursive-include configs *.json
+recursive-include docs *.md *.png *.pdf
+recursive-include examples *.py
+recursive-include scripts *.py
+recursive-include tests *.py *.json
+recursive-include reproduction *.py *.md *.json
+recursive-include results/reference *.json *.npz
+recursive-include .github *.yml

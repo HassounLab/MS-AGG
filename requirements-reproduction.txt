@@ -1,0 +1,12 @@
+# Release-candidate validation environment: Linux, Python 3.10.
+# Historical experiments retain their own dependency metadata.
+# Choose the PyTorch CPU/CUDA wheel for your machine; validation used CUDA 12.4.
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+lightgbm==4.7.0
+catboost==1.2.10
+torch==2.6.0
+rdkit==2025.3.6
+myopic-mces==1.0.1
+pulp==3.3.0

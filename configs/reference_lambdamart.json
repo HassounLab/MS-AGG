@@ -1,0 +1,20 @@
+{
+  "description": "Portable reference configuration; not a certified source of the manuscript's complete formula row",
+  "algorithm": "lambdamart",
+  "seed": 0,
+  "group_cap": 10000,
+  "early_stopping_rounds": 0,
+  "parameters": {
+    "n_estimators": 200,
+    "learning_rate": 0.03,
+    "num_leaves": 31,
+    "max_depth": 5,
+    "min_child_samples": 200,
+    "colsample_bytree": 0.7,
+    "subsample": 0.8,
+    "subsample_freq": 5,
+    "reg_lambda": 1.0,
+    "n_jobs": 8,
+    "verbosity": -1
+  }
+}

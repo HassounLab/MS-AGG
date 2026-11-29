@@ -1,0 +1,8 @@
+{
+  "description": "Portable CPU listwise MLP; training-column mean imputation and standardization",
+  "algorithm": "mlp",
+  "seed": 0,
+  "group_cap": null,
+  "early_stopping_rounds": 0,
+  "parameters": {"epochs": 5, "learning_rate": 0.001, "hidden_units": 64, "threads": 1}
+}

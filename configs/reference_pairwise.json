@@ -1,0 +1,10 @@
+{
+  "algorithm": "pairwise",
+  "seed": 42,
+  "parameters": {
+    "C": 1,
+    "max_iter": 2000,
+    "tol": 0.0001,
+    "max_negative_pairs": 64
+  }
+}

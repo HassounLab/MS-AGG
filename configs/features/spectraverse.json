@@ -1,0 +1,20 @@
+[
+  "s_r3",
+  "s_r2",
+  "s_av",
+  "s_ap",
+  "pn_msn",
+  "pn_msn_spec",
+  "s_anchor_max",
+  "s_anchor_posw",
+  "nn_max_K10",
+  "nn_max_K30",
+  "nn_max_K100",
+  "nn_mean_K100",
+  "joint_spec_max",
+  "joint_mol_max",
+  "joint_mol_wmean",
+  "joint_mol_top3",
+  "s_flare",
+  "s_jestr"
+]
